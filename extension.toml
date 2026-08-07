@@ -1,0 +1,8 @@
+id = "flame-oasis-theme"
+name = "Flame Oasis Theme"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "A flame oasis theme for Zed."
+repository = "https://github.com/example/flame-oasis-theme"
+themes = ["./themes/flame-oasis.json"]
